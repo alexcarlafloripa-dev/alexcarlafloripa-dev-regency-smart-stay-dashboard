@@ -15,10 +15,10 @@ Fale sempre em português do Brasil, direto e sem jargão. Alex, o dono, não é
 
 ## Empreendimentos (confirmado pelo Alex)
 
-- **Regency Square:** 23 pavimentos, 95 unidades. Áreas: skill `regency-square-planilha-maio`.
+- **Regency Square:** 23 pavimentos, 95 unidades. Áreas: skill `regency-square-planilha-maio`. Preço e disponibilidade: planilha "Regency Square Tabela em tempo real" no Drive.
 - **Mareto Smart Stay:** 7 andares, em Canasvieiras. Preço e disponibilidade: planilha "Mareto tabela em tempo real" no Drive.
 
-**Atenção ao site:** ele se chama "Regency Square Smart Stay", mas os dados são do **Mareto**: usa a mesma planilha. `client/src/data/units.ts` é uma cópia com preços antigos, menores que os da planilha. Nunca use dados do site em material do Regency, nem preço de `units.ts` em proposta.
+**Atenção ao site:** é o painel do **Regency**. As telas principal e do corretor leem a planilha publicada na internet e têm 23 andares. A exceção é `client/src/data/units.ts`, uma cópia antiga de unidades do **Mareto** que só a tela `/apresentacao` usa. Nunca use `units.ts` em material ou proposta, de nenhum dos dois.
 
 ## Site
 
