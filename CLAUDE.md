@@ -16,9 +16,9 @@ Fale sempre em português do Brasil, direto e sem jargão. Alex, o dono, não é
 ## Empreendimentos (confirmado pelo Alex)
 
 - **Regency Square:** 23 pavimentos, 95 unidades. Áreas: skill `regency-square-planilha-maio`.
-- **Mareto Smart Stay:** 7 andares.
+- **Mareto Smart Stay:** 7 andares, em Canasvieiras. Preço e disponibilidade: planilha "Mareto tabela em tempo real" no Drive.
 
-**Atenção ao site:** ele se chama "Regency Square Smart Stay", mas `client/src/data/units.ts` traz um prédio de 7 andares com 88 unidades em Canasvieiras. Não é o Regency de 23 pavimentos. Nunca use preço, área ou unidade do site em material do Regency. Só trate esses dados como Mareto depois que o Alex confirmar.
+**Atenção ao site:** ele se chama "Regency Square Smart Stay", mas os dados são do **Mareto**: usa a mesma planilha. `client/src/data/units.ts` é uma cópia com preços antigos, menores que os da planilha. Nunca use dados do site em material do Regency, nem preço de `units.ts` em proposta.
 
 ## Site
 
